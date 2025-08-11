@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="VcsDirectoryMappings">
+    <mapping directory="$USER_HOME$/RiderProjects/BusTerminal" vcs="Git" />
+    <mapping directory="$USER_HOME$/RiderProjects/ConsoleApp1" vcs="Git" />
+    <mapping directory="$USER_HOME$/RiderProjects/ConsoleApp2" vcs="Git" />
+    <mapping directory="$USER_HOME$/RiderProjects/ConsoleApp3" vcs="Git" />
+    <mapping directory="$USER_HOME$/RiderProjects/TaskTracker" vcs="Git" />
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
   </component>
 </project>
