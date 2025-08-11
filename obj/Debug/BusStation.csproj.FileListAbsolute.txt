@@ -1,0 +1,10 @@
+C:\Users\ZyawaWin\source\repos\BusStation\bin\Debug\BusStation.exe.config
+C:\Users\ZyawaWin\source\repos\BusStation\bin\Debug\BusStation.exe
+C:\Users\ZyawaWin\source\repos\BusStation\bin\Debug\BusStation.pdb
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.csproj.AssemblyReference.cache
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.Form1.resources
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.Properties.Resources.resources
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.csproj.GenerateResource.cache
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.csproj.CoreCompileInputs.cache
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.exe
+C:\Users\ZyawaWin\source\repos\BusStation\obj\Debug\BusStation.pdb

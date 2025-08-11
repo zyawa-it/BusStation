@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZyawaWin\\source\\repos\\BusStation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50882BBF-90D9-4918-B282-EF753DC84DEF}|BusStation.csproj|c:\\users\\zyawawin\\source\\repos\\busstation\\busstation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{50882BBF-90D9-4918-B282-EF753DC84DEF}|BusStation.csproj|solutionrelative:busstation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50882BBF-90D9-4918-B282-EF753DC84DEF}|BusStation.csproj|c:\\users\\zyawawin\\source\\repos\\busstation\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{50882BBF-90D9-4918-B282-EF753DC84DEF}|BusStation.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BusStation",
+              "DocumentMoniker": "C:\\Users\\ZyawaWin\\source\\repos\\BusStation\\BusStation.csproj",
+              "RelativeDocumentMoniker": "BusStation.csproj",
+              "ToolTip": "C:\\Users\\ZyawaWin\\source\\repos\\BusStation\\BusStation.csproj",
+              "RelativeToolTip": "BusStation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-04T14:03:52.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\ZyawaWin\\source\\repos\\BusStation\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\ZyawaWin\\source\\repos\\BusStation\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T13:53:04.518Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
